@@ -1,0 +1,16 @@
+# datos crudos de Kaggle (grandes; descargar de la competencia)
+data/train.csv
+data/test.csv
+data/transactions.csv
+
+# artefactos
+catboost_info/
+**/catboost_info/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+__pycache__/
+**/__pycache__/
+.DS_Store
+
+# entorno/agente
+.claude/
